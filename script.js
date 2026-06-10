@@ -10,7 +10,7 @@ async function sendGraph() {
   output.textContent = "Loading...";
 
   try {
-    const response = await fetch("http://localhost:3000/api/graph", {
+    const response = await fetch("https://sit-fullstack-graph-api.onrender.com/api/graph", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
